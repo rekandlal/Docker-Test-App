@@ -2,6 +2,9 @@
 
 A hands-on Docker networking practice project using a mini student registration web application.
 
+<img width="541" height="647" alt="image" src="https://github.com/user-attachments/assets/d28f13d9-bab0-41c6-96d5-825abb47dcc1" />
+
+
 ## Tech Stack
 - Node.js
 - Express.js
